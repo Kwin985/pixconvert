@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { useConverterStore } from '@/store/useConverterStore';
 
 const DOWNLOAD_URL =
-  'https://github.com/Kwin985/PixConvert-App/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
+  'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
 
 const defaultFeatures = [
   { icon: Zap, title: 'Lightning Fast', desc: 'Native performance, no browser overhead' },

@@ -134,7 +134,7 @@ export function organizationSchema() {
     knowsAbout: ['WebP', 'AVIF', 'JPG', 'PNG', 'SVG', 'Image Compression', 'Image Format Conversion', 'Browser-side Image Processing'],
     sameAs: [
       'https://github.com/Kwin985/pixconvert',
-      'https://github.com/Kwin985/PixConvert-App',
+      'https://github.com/Kwin985/PixConvert-Releases',
       'https://afdian.com/a/pixconvert',
       'https://ko-fi.com/pixconvert',
     ],

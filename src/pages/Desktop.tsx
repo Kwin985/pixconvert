@@ -9,7 +9,7 @@ import { useConverterStore } from '@/store/useConverterStore';
 import SEO, { softwareAppSchema, faqPageSchema, breadcrumbSchema } from '@/components/SEO';
 
 const DOWNLOAD_URL =
-  'https://github.com/Kwin985/PixConvert-App/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
+  'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
 const BASE_URL = 'https://pixconvert.cn';
 
 const TOOL_ICONS = [
