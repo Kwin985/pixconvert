@@ -9,6 +9,7 @@ import ToAVIF from "@/pages/ToAVIF";
 import ToJPG from "@/pages/ToJPG";
 import ToPNG from "@/pages/ToPNG";
 import ToSVG from "@/pages/ToSVG";
+import Desktop from "@/pages/Desktop";
 import PairPage from "@/pages/PairPage";
 
 const PAIR_SLUGS = [
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="/to-jpg" element={<ToJPG />} />
           <Route path="/to-png" element={<ToPNG />} />
           <Route path="/to-svg" element={<ToSVG />} />
+          <Route path="/desktop" element={<Desktop />} />
           {PAIR_SLUGS.map((slug) => (
             <Route key={slug} path={`/${slug}`} element={<PairPage slug={slug} />} />
           ))}

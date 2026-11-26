@@ -70,6 +70,7 @@ const ROUTES = [
   '/avif-to-png',
   '/jpg-to-png',
   '/png-to-jpg',
+  '/desktop',
 ];
 
 const MIME = {

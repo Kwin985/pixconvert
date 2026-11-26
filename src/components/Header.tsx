@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Image, GitCompare, HelpCircle, FileImage, MessageSquare } from 'lucide-react';
+import { Image, GitCompare, HelpCircle, FileImage, MessageSquare, Monitor } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import ThemeToggle from '@/components/ThemeToggle';
@@ -20,6 +20,7 @@ export default function Header() {
     { path: '/to-svg', label: t('nav.toSvg'), icon: FileImage },
     { path: '/compare', label: t('nav.compare'), icon: GitCompare },
     { path: '/faq', label: t('nav.faq'), icon: HelpCircle },
+    { path: '/desktop', label: t('nav.desktop'), icon: Monitor },
   ];
 
   const isActive = (path: string) => location.pathname === path;

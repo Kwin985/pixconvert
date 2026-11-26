@@ -7,6 +7,7 @@
     "toSvg": "To SVG",
     "compare": "Compare",
     "faq": "FAQ",
+    "desktop": "Desktop App",
     "feedback": "Feedback"
   },
   "header": {
@@ -28,7 +29,7 @@
     "description": "Download the Windows desktop version for better performance, system integration, and offline usage. Same privacy-first approach — all processing stays on your machine.",
     "downloadBtn": "Download for Windows",
     "version": "v0.1.0",
-    "size": "5.5 MB",
+    "size": "6.1 MB",
     "platform": "Windows x64",
     "features": [
       {
@@ -44,6 +45,183 @@
         "desc": "Right-click convert from File Explorer"
       }
     ]
+  },
+  "desktopPage": {
+    "badge": "Windows Desktop App",
+    "title": "PixConvert for Windows",
+    "subtitle": "Native image converter with an 18-in-1 photo toolbox — free, offline, and private",
+    "description": "PixConvert Desktop converts images at native speed with no browser limits, accepts HEIC and TIFF input, and bundles 18 photo tools: batch rename, smart cutout, ID photos, document scan, OCR and more. All processing stays on your PC.",
+    "downloadBtn": "Download for Windows",
+    "free": "Free",
+    "version": "Version v0.1.0",
+    "size": "6.1 MB installer",
+    "platform": "Windows 10/11 (64-bit)",
+    "whyTitle": "Why the desktop version",
+    "why": [
+      {
+        "title": "Native speed, no browser limits",
+        "desc": "A Rust engine converts hundreds of images at once, free from browser memory caps and UI freezes. Very large batches that strain the web version run smoothly here."
+      },
+      {
+        "title": "Fully offline",
+        "desc": "Install once and work without an internet connection. Your images never leave the machine — the same privacy-first approach as the web version."
+      },
+      {
+        "title": "More input formats",
+        "desc": "Supports 14 input formats including HEIC/HEIF (iPhone photos), TIFF, BMP, ICO and SVG — formats that browsers handle poorly or not at all."
+      },
+      {
+        "title": "18-in-1 image toolbox",
+        "desc": "Batch rename, dedupe, stitch, collage, animation, icon generation, smart cutout, ID photos, document scan, PDF, OCR and more — all inside one small installer."
+      }
+    ],
+    "toolboxTitle": "Everything in the toolbox",
+    "toolboxDesc": "Switch to toolbox mode from the app sidebar — every tool works in batch.",
+    "tools": [
+      {
+        "name": "Batch Rename",
+        "desc": "Rename hundreds of photos at once with flexible rules"
+      },
+      {
+        "name": "Find Duplicates",
+        "desc": "Find and clean up duplicate images by content"
+      },
+      {
+        "name": "Grid Slice",
+        "desc": "Slice one image into an N×M grid"
+      },
+      {
+        "name": "Stitch Images",
+        "desc": "Merge multiple images into one long image"
+      },
+      {
+        "name": "Collage",
+        "desc": "Auto-arrange photos into collage layouts"
+      },
+      {
+        "name": "Animation",
+        "desc": "Build GIF/WebP animations from image frames"
+      },
+      {
+        "name": "Icon Suite",
+        "desc": "Generate multi-size app and favicon icon sets in one click"
+      },
+      {
+        "name": "Batch Crop",
+        "desc": "Crop many images to one uniform size"
+      },
+      {
+        "name": "Smart Cutout",
+        "desc": "Remove image backgrounds with smart cutout"
+      },
+      {
+        "name": "Batch Cutout",
+        "desc": "Remove backgrounds on many images at once"
+      },
+      {
+        "name": "ID Photo",
+        "desc": "Standard ID photos with size presets and background color change"
+      },
+      {
+        "name": "Batch ID Photo",
+        "desc": "Process ID photos in batches"
+      },
+      {
+        "name": "Document Scan",
+        "desc": "Turn document photos into clean scans"
+      },
+      {
+        "name": "PDF Tools",
+        "desc": "Convert images to PDF and back"
+      },
+      {
+        "name": "Image Info",
+        "desc": "View and edit EXIF metadata"
+      },
+      {
+        "name": "History",
+        "desc": "Local conversion history — re-export anytime"
+      },
+      {
+        "name": "Performance",
+        "desc": "Conversion performance benchmark panel"
+      },
+      {
+        "name": "OCR Text Extraction",
+        "desc": "Extract text from images"
+      }
+    ],
+    "convertTitle": "Conversion features",
+    "convertFeatures": [
+      {
+        "title": "Formats",
+        "desc": "Input JPG/PNG/WebP/AVIF/GIF/BMP/TIFF/HEIC/ICO/SVG — output JPG/PNG/WebP/AVIF"
+      },
+      {
+        "title": "Quality control",
+        "desc": "Quality slider, lossless mode, and compression presets"
+      },
+      {
+        "title": "Resize & transform",
+        "desc": "Scale, target size, crop, rotate, and flip"
+      },
+      {
+        "title": "Watermark & filters",
+        "desc": "Add watermarks and apply image filters during conversion"
+      },
+      {
+        "title": "Metadata",
+        "desc": "Preserve or strip EXIF metadata on output"
+      },
+      {
+        "title": "Output naming",
+        "desc": "Custom naming patterns for batch exports"
+      }
+    ],
+    "usageTitle": "How to use",
+    "usage": [
+      {
+        "name": "Download & install",
+        "desc": "Click the download button, run the setup file, and follow the wizard. The installer is about 6 MB."
+      },
+      {
+        "name": "Drag in images",
+        "desc": "Drop files or folders into the window, or pick them with the system file dialog."
+      },
+      {
+        "name": "Choose format & settings",
+        "desc": "Pick the output format, adjust quality/resize/watermark as needed, and start converting."
+      },
+      {
+        "name": "Save results",
+        "desc": "Converted files are saved to the folder you choose with your naming pattern. Open the toolbox for advanced editing."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is the desktop version free?",
+        "a": "Yes. PixConvert Desktop is free to use with no watermark, no registration, and no conversion limits."
+      },
+      {
+        "q": "What is the difference from the web version?",
+        "a": "The web version runs in your browser and is best for quick conversions without installing anything. The desktop version runs natively on Windows: it is faster for large batches, works offline, accepts more input formats such as HEIC/HEIF and TIFF, and includes an 18-tool image toolbox that goes far beyond format conversion."
+      },
+      {
+        "q": "Will my images be uploaded anywhere?",
+        "a": "No. All conversion and toolbox processing happens locally on your PC — the app does not upload your images."
+      },
+      {
+        "q": "What are the system requirements?",
+        "a": "Windows 10 or 11, 64-bit. The installer is about 6 MB and installs in seconds."
+      },
+      {
+        "q": "How do I update to a newer version?",
+        "a": "Download the latest installer from this page and run it — it replaces the old version while keeping your settings."
+      }
+    ],
+    "learnMore": "Learn more",
+    "webCta": "Prefer no install? Use the web version"
   },
   "hero": {
     "badge": "Next-Gen Image Format Converter",

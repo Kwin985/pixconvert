@@ -186,6 +186,12 @@
 
   <!-- Other pages (trailing-slash canonical) -->
   <url>
+    <loc>https://pixconvert.cn/desktop/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pixconvert.cn/compare/</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { Download, Zap, WifiOff, Layers } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useConverterStore } from '@/store/useConverterStore';
@@ -24,6 +25,7 @@ export default function DesktopDownloadSection() {
   const version = t('desktop.version', { defaultValue: 'v0.1.0' });
   const size = t('desktop.size', { defaultValue: '5.5 MB' });
   const platform = t('desktop.platform', { defaultValue: 'Windows x64' });
+  const learnMore = t('desktopPage.learnMore', { defaultValue: 'Learn more' });
 
   const iconMap: Record<string, typeof Zap> = {
     'Lightning Fast': Zap,
@@ -102,6 +104,12 @@ export default function DesktopDownloadSection() {
             <Download className="w-5 h-5" />
             {downloadBtn}
           </a>
+          <Link
+            to="/desktop"
+            className={`inline-flex items-center px-5 py-3 rounded-xl border font-medium hover:border-neon hover:text-neon transition-colors ${cardClass}`}
+          >
+            {learnMore}
+          </Link>
           <div className={`flex items-center gap-4 text-xs ${metaClass}`}>
             <span>{version}</span>
             <span className="w-1 h-1 rounded-full bg-current" />

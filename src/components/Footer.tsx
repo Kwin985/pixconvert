@@ -33,6 +33,13 @@ export default function Footer() {
             <Link to="/faq" className={`text-sm hover:text-neon transition-colors ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>
               {t('footer.faq')}
             </Link>
+            <Link
+              to="/desktop"
+              className={`flex items-center gap-1.5 text-sm hover:text-neon transition-colors ${isDark ? 'text-gray-400' : 'text-gray-500'}`}
+            >
+              <Download className="w-4 h-4" />
+              {t('footer.desktopApp')}
+            </Link>
             <a
               href={EMAIL_MAILTO}
               className={`flex items-center gap-1.5 text-sm hover:text-neon transition-colors ${isDark ? 'text-gray-400' : 'text-gray-500'}`}
