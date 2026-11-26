@@ -7,6 +7,8 @@ import {
 import { useTranslation } from 'react-i18next';
 import { useConverterStore } from '@/store/useConverterStore';
 import SEO, { softwareAppSchema, faqPageSchema, breadcrumbSchema } from '@/components/SEO';
+import { useDownloadCount } from '@/hooks/useDownloadCount';
+import { trackDesktopDownload } from '@/lib/gtag';
 
 const DOWNLOAD_URL =
   'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
@@ -46,6 +48,7 @@ export default function Desktop() {
   const faqTitle = t('desktopPage.faqTitle');
   const faq = (t('desktopPage.faq', { returnObjects: true }) as unknown as QA[]) || [];
   const webCta = t('desktopPage.webCta');
+  const downloadCount = useDownloadCount();
 
   const heading = isDark ? 'text-white' : 'text-gray-900';
   const body = isDark ? 'text-gray-400' : 'text-gray-600';
@@ -81,6 +84,7 @@ export default function Desktop() {
           <a
             href={DOWNLOAD_URL}
             download
+            onClick={() => trackDesktopDownload('desktop-hero')}
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-neon text-surface-0 font-semibold hover:opacity-90 transition-opacity shadow-lg shadow-neon/25"
           >
             <Download className="w-5 h-5" />
@@ -92,6 +96,12 @@ export default function Desktop() {
             <span>{size}</span>
             <span className="w-1 h-1 rounded-full bg-current" />
             <span>{platform}</span>
+            {downloadCount !== null && (
+              <>
+                <span className="w-1 h-1 rounded-full bg-current" />
+                <span>{t('desktop.downloadCount', { count: downloadCount.toLocaleString() })}</span>
+              </>
+            )}
           </div>
           <p className={`mt-4 text-sm ${body}`}>{description}</p>
         </motion.div>
@@ -193,6 +203,7 @@ export default function Desktop() {
         <a
           href={DOWNLOAD_URL}
           download
+          onClick={() => trackDesktopDownload('desktop-cta')}
           className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-neon text-surface-0 font-semibold hover:opacity-90 transition-opacity shadow-lg shadow-neon/25"
         >
           <Download className="w-5 h-5" />

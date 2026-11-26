@@ -12,6 +12,7 @@ export enum GAEvent {
   THEME_TOGGLE = 'theme_toggle',
   LANGUAGE_CHANGE = 'language_change',
   COMPARE_IMAGE = 'compare_image',
+  DESKTOP_DOWNLOAD = 'desktop_download',
 }
 
 // GA4 自定义事件参数
@@ -179,6 +180,14 @@ export function trackLanguageChange(language: string) {
 export function trackCompareImage(format: string) {
   gtag(GAEvent.COMPARE_IMAGE, {
     compare_format: format,
+    send_to: GA4_ID,
+  });
+}
+
+// 桌面版安装包下载点击
+export function trackDesktopDownload(page: string) {
+  gtag(GAEvent.DESKTOP_DOWNLOAD, {
+    page,
     send_to: GA4_ID,
   });
 }

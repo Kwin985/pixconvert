@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { Download, Zap, WifiOff, Layers } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useConverterStore } from '@/store/useConverterStore';
+import { useDownloadCount } from '@/hooks/useDownloadCount';
+import { trackDesktopDownload } from '@/lib/gtag';
 
 const DOWNLOAD_URL =
   'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
@@ -27,6 +29,8 @@ export default function DesktopDownloadSection() {
   const size = t('desktop.size', { defaultValue: '28.6 MB' });
   const platform = t('desktop.platform', { defaultValue: 'Windows x64' });
   const learnMore = t('desktopPage.learnMore', { defaultValue: 'Learn more' });
+  const downloadCount = useDownloadCount();
+  const countText = t('desktop.downloadCount', { count: (downloadCount ?? 0).toLocaleString() });
 
   const iconMap: Record<string, typeof Zap> = {
     'Lightning Fast': Zap,
@@ -100,6 +104,7 @@ export default function DesktopDownloadSection() {
           <a
             href={DOWNLOAD_URL}
             download
+            onClick={() => trackDesktopDownload('home')}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-neon text-surface-0 font-semibold hover:opacity-90 transition-opacity shadow-lg shadow-neon/25"
           >
             <Download className="w-5 h-5" />
@@ -117,6 +122,12 @@ export default function DesktopDownloadSection() {
             <span>{size}</span>
             <span className="w-1 h-1 rounded-full bg-current" />
             <span>{platform}</span>
+            {downloadCount !== null && (
+              <>
+                <span className="w-1 h-1 rounded-full bg-current" />
+                <span>{countText}</span>
+              </>
+            )}
           </div>
         </motion.div>
       </div>
