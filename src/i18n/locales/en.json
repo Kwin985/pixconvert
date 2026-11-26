@@ -29,7 +29,7 @@
     "description": "Download the Windows desktop version for better performance, system integration, and offline usage. Same privacy-first approach — all processing stays on your machine.",
     "downloadBtn": "Download for Windows",
     "version": "v0.1.0",
-    "size": "6.1 MB",
+    "size": "28.6 MB",
     "platform": "Windows x64",
     "features": [
       {
@@ -54,7 +54,7 @@
     "downloadBtn": "Download for Windows",
     "free": "Free",
     "version": "Version v0.1.0",
-    "size": "6.1 MB installer",
+    "size": "28.6 MB installer",
     "platform": "Windows 10/11 (64-bit)",
     "whyTitle": "Why the desktop version",
     "why": [
@@ -72,7 +72,7 @@
       },
       {
         "title": "18-in-1 image toolbox",
-        "desc": "Batch rename, dedupe, stitch, collage, animation, icon generation, smart cutout, ID photos, document scan, PDF, OCR and more — all inside one small installer."
+        "desc": "Batch rename, dedupe, stitch, collage, animation, icon generation, smart cutout, ID photos, document scan, PDF, OCR and more — all in one installer."
       }
     ],
     "toolboxTitle": "Everything in the toolbox",
@@ -182,7 +182,7 @@
     "usage": [
       {
         "name": "Download & install",
-        "desc": "Click the download button, run the setup file, and follow the wizard. The installer is about 6 MB."
+        "desc": "Click the download button, run the setup file, and follow the wizard."
       },
       {
         "name": "Drag in images",
@@ -213,7 +213,7 @@
       },
       {
         "q": "What are the system requirements?",
-        "a": "Windows 10 or 11, 64-bit. The installer is about 6 MB and installs in seconds."
+        "a": "Windows 10 or 11, 64-bit. The installer is about 29 MB and installs in seconds."
       },
       {
         "q": "How do I update to a newer version?",

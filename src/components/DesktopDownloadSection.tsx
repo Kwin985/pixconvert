@@ -4,7 +4,8 @@ import { Download, Zap, WifiOff, Layers } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useConverterStore } from '@/store/useConverterStore';
 
-const DOWNLOAD_URL = '/downloads/PixConvert_0.1.0_x64-setup.exe';
+const DOWNLOAD_URL =
+  'https://github.com/Kwin985/PixConvert-App/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
 
 const defaultFeatures = [
   { icon: Zap, title: 'Lightning Fast', desc: 'Native performance, no browser overhead' },
@@ -23,7 +24,7 @@ export default function DesktopDownloadSection() {
   const description = t('desktop.description', { defaultValue: 'Download the Windows desktop version for better performance, system integration, and offline usage. Same privacy-first approach — all processing stays on your machine.' });
   const downloadBtn = t('desktop.downloadBtn', { defaultValue: 'Download for Windows' });
   const version = t('desktop.version', { defaultValue: 'v0.1.0' });
-  const size = t('desktop.size', { defaultValue: '5.5 MB' });
+  const size = t('desktop.size', { defaultValue: '28.6 MB' });
   const platform = t('desktop.platform', { defaultValue: 'Windows x64' });
   const learnMore = t('desktopPage.learnMore', { defaultValue: 'Learn more' });
 
