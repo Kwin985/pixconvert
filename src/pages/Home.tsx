@@ -5,7 +5,7 @@ import { useConverterStore } from '@/store/useConverterStore';
 import { useImageConverter } from '@/hooks/useImageConverter';
 import { useHistory } from '@/hooks/useHistory';
 import { trackConversion } from '@/lib/gtag';
-import SEO, { organizationSchema, webApplicationSchema, breadcrumbSchema } from '@/components/SEO';
+import SEO, { organizationSchema, webApplicationSchema, webSiteSchema, breadcrumbSchema } from '@/components/SEO';
 import HeroSection from '@/components/HeroSection';
 import FileUploadZone from '@/components/FileUploadZone';
 import FileList from '@/components/FileList';
@@ -87,6 +87,7 @@ export default function HomePage() {
         description="Convert WebP, AVIF, JPG, PNG & SVG free in your browser. No uploads, no watermark, batch conversion - your files never leave your device."
         path="/"
         structuredData={[
+          webSiteSchema(),
           organizationSchema(),
           webApplicationSchema(),
           breadcrumbSchema([{ name: 'PixConvert', url: 'https://pixconvert.cn/' }]),

@@ -118,18 +118,41 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${BASE_URL}/#organization`,
     name: 'PixConvert',
-    url: BASE_URL,
+    alternateName: 'PixConvert 图片转换',
+    url: `${BASE_URL}/`,
     logo: `${BASE_URL}/icon-512.png`,
     description: 'Free online image format converter supporting WebP, AVIF, JPG, PNG, and SVG. All processing done locally in your browser.',
     slogan: 'Image Conversion, Never Been Easier',
     email: 'mdvrinsider@gmail.com',
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: 'mdvrinsider@gmail.com',
+    },
     knowsAbout: ['WebP', 'AVIF', 'JPG', 'PNG', 'SVG', 'Image Compression', 'Image Format Conversion', 'Browser-side Image Processing'],
     sameAs: [
       'https://github.com/Kwin985/pixconvert',
+      'https://github.com/Kwin985/PixConvert-App',
       'https://afdian.com/a/pixconvert',
       'https://ko-fi.com/pixconvert',
     ],
+  };
+}
+
+/** WebSite – anchors the site entity for search & AI engines */
+export function webSiteSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${BASE_URL}/#website`,
+    name: 'PixConvert',
+    alternateName: 'PixConvert 图片转换',
+    url: `${BASE_URL}/`,
+    description: 'Free online image format converter for WebP, AVIF, JPG, PNG and SVG. 100% browser-side processing, no uploads.',
+    publisher: { '@id': `${BASE_URL}/#organization` },
+    inLanguage: ['en', 'zh'],
   };
 }
 
