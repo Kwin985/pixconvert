@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import {
   Download, Pencil, Copy, LayoutGrid, Combine, Images, Play, Star, Crop,
   Scissors, Layers, User, Users, ScanLine, FileText, Info, Clock, Activity, Type, Globe,
+  Sparkles, Zap, Wrench, ShieldCheck,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useConverterStore } from '@/store/useConverterStore';
@@ -22,6 +23,9 @@ const TOOL_ICONS = [
 interface NamedItem { name: string; desc: string }
 interface QA { q: string; a: string }
 interface TT { title: string; desc: string }
+interface ReleaseGroup { title: string; items: string[] }
+
+const RELEASE_ICONS = [Sparkles, Zap, Wrench, ShieldCheck];
 
 export default function Desktop() {
   const isDark = useConverterStore((s) => s.isDark);
@@ -49,6 +53,9 @@ export default function Desktop() {
   const faq = (t('desktopPage.faq', { returnObjects: true }) as unknown as QA[]) || [];
   const webCta = t('desktopPage.webCta');
   const downloadCount = useDownloadCount();
+  const releaseTitle = t('desktopPage.releaseTitle');
+  const releaseVersion = t('desktopPage.releaseVersion');
+  const releaseGroups = (t('desktopPage.releaseGroups', { returnObjects: true }) as unknown as ReleaseGroup[]) || [];
 
   const heading = isDark ? 'text-white' : 'text-gray-900';
   const body = isDark ? 'text-gray-400' : 'text-gray-600';
@@ -106,6 +113,37 @@ export default function Desktop() {
           <p className={`mt-4 text-sm ${body}`}>{description}</p>
         </motion.div>
       </section>
+
+      {/* What's new */}
+      {releaseGroups.length > 0 && (
+        <section className="py-10 container max-w-5xl mx-auto px-4">
+          <h2 className={`text-2xl font-bold text-center ${heading}`}>{releaseTitle}</h2>
+          <p className={`text-sm text-center mt-2 mb-8 ${body}`}>{releaseVersion}</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {releaseGroups.map((group, i) => {
+              const Icon = RELEASE_ICONS[i % RELEASE_ICONS.length];
+              return (
+                <div key={group.title} className={`rounded-xl p-5 border ${card}`}>
+                  <div className="flex items-center gap-2 mb-3">
+                    <div className={`w-9 h-9 rounded-lg flex items-center justify-center ${iconBg}`}>
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <h3 className={`font-semibold ${heading}`}>{group.title}</h3>
+                  </div>
+                  <ul className="space-y-1.5">
+                    {group.items.map((item) => (
+                      <li key={item} className={`flex gap-2 text-sm leading-relaxed ${body}`}>
+                        <span className="text-neon mt-0.5">•</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {/* Why desktop */}
       <section className="py-10 container max-w-5xl mx-auto px-4">

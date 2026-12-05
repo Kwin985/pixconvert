@@ -57,6 +57,43 @@
     "version": "Version v0.1.1",
     "size": "23.5 MB installer",
     "platform": "Windows 10/11 (64-bit)",
+    "releaseTitle": "What's new",
+    "releaseVersion": "v0.1.1 · December 5, 2026",
+    "releaseGroups": [
+      {
+        "title": "New features",
+        "items": [
+          "Editing workspace with layers, masks and ICC color management",
+          "Skin-smoothing and whitening filters with beauty presets",
+          "Before/after comparison preview slider",
+          "PDF text extraction, histogram analysis and batch crop in the toolbox"
+        ]
+      },
+      {
+        "title": "Faster",
+        "items": [
+          "New JPEG encoder and DCT-scaled decoding for thumbnails and previews",
+          "Document scan, matting, layer compositing and more now run in parallel",
+          "Target-size compression is faster and more accurate, with lower memory usage"
+        ]
+      },
+      {
+        "title": "Toolbox upgrades",
+        "items": [
+          "OCR upgraded to RapidOCR (PP-OCRv6) — offline and more accurate",
+          "Unified progress and cancel for batch tasks",
+          "HEIC decoding moved to a Web Worker to keep the UI smooth"
+        ]
+      },
+      {
+        "title": "Fixes & polish",
+        "items": [
+          "19 audit fixes covering crash isolation, OOM protection and race conditions",
+          "Pixel pre-checks before decoding and a production CSP for safer output",
+          "Installer size reduced from about 29 MB to 23.5 MB"
+        ]
+      }
+    ],
     "whyTitle": "Why the desktop version",
     "why": [
       {
