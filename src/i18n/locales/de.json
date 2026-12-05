@@ -211,8 +211,8 @@
     "subtitle": "Schneller, stabiler, offline nutzbar",
     "description": "Laden Sie die Windows-Desktop-Version herunter für bessere Leistung, Systemintegration und Offline-Nutzung. Selber datenschutzfreundlicher Ansatz — alle Verarbeitung läuft lokal auf Ihrem Rechner.",
     "downloadBtn": "Für Windows herunterladen",
-    "version": "v0.1.0",
-    "size": "5.5 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "features": [
       {

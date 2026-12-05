@@ -211,8 +211,8 @@
     "subtitle": "Plus rapide, plus stable, fonctionne hors ligne",
     "description": "Téléchargez la version Windows desktop pour de meilleures performances, une intégration système et une utilisation hors ligne. Même approche axée sur la confidentialité — tout le traitement se fait sur votre machine.",
     "downloadBtn": "Télécharger pour Windows",
-    "version": "v0.1.0",
-    "size": "5.5 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "features": [
       {

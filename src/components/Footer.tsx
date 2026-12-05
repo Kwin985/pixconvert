@@ -8,8 +8,6 @@ const EMAIL_USER = 'mdvrinsider';
 const EMAIL_DOMAIN = 'gmail.com';
 const EMAIL_FULL = `${EMAIL_USER}@${EMAIL_DOMAIN}`;
 const EMAIL_MAILTO = `mailto:${EMAIL_FULL}`;
-const DESKTOP_DOWNLOAD_URL =
-  'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
 
 export default function Footer() {
   const isDark = useConverterStore((s) => s.isDark);

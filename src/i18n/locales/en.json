@@ -28,8 +28,8 @@
     "subtitle": "Faster, more stable, work offline",
     "description": "Download the Windows desktop version for better performance, system integration, and offline usage. Same privacy-first approach — all processing stays on your machine.",
     "downloadBtn": "Download for Windows",
-    "version": "v0.1.0",
-    "size": "28.6 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "downloadCount": "{{count}} downloads",
     "features": [
@@ -54,8 +54,8 @@
     "description": "PixConvert Desktop converts images at native speed with no browser limits, accepts HEIC and TIFF input, and bundles 18 photo tools: batch rename, smart cutout, ID photos, document scan, OCR and more. All processing stays on your PC.",
     "downloadBtn": "Download for Windows",
     "free": "Free",
-    "version": "Version v0.1.0",
-    "size": "28.6 MB installer",
+    "version": "Version v0.1.1",
+    "size": "23.5 MB installer",
     "platform": "Windows 10/11 (64-bit)",
     "whyTitle": "Why the desktop version",
     "why": [
@@ -214,7 +214,7 @@
       },
       {
         "q": "What are the system requirements?",
-        "a": "Windows 10 or 11, 64-bit. The installer is about 29 MB and installs in seconds."
+        "a": "Windows 10 or 11, 64-bit. The installer is about 23 MB and installs in seconds."
       },
       {
         "q": "How do I update to a newer version?",

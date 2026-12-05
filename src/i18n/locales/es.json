@@ -211,8 +211,8 @@
     "subtitle": "Más rápido, más estable, funciona sin conexión",
     "description": "Descarga la versión de escritorio para Windows para mejor rendimiento, integración con el sistema y uso sin conexión. Mismo enfoque centrado en la privacidad — todo el procesamiento se hace en tu equipo.",
     "downloadBtn": "Descargar para Windows",
-    "version": "v0.1.0",
-    "size": "5.5 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "features": [
       {

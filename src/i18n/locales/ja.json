@@ -211,8 +211,8 @@
     "subtitle": "より速く、より安定、オフラインでも使用可能",
     "description": "Windows デスクトップ版をダウンロードして、よりスムーズなパフォーマンス、システム統合、オフライン利用をお楽しみください。プライバシーファーストのアプローチは同じです — すべての処理はローカルで実行されます。",
     "downloadBtn": "Windows 版をダウンロード",
-    "version": "v0.1.0",
-    "size": "5.5 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "features": [
       {

@@ -7,7 +7,7 @@ import { useDownloadCount } from '@/hooks/useDownloadCount';
 import { trackDesktopDownload } from '@/lib/gtag';
 
 const DOWNLOAD_URL =
-  'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.0/PixConvert_0.1.0_x64-setup.exe';
+  'https://github.com/Kwin985/PixConvert-Releases/releases/download/v0.1.1/PixConvert_0.1.1_x64-setup.exe';
 
 const defaultFeatures = [
   { icon: Zap, title: 'Lightning Fast', desc: 'Native performance, no browser overhead' },
@@ -25,8 +25,8 @@ export default function DesktopDownloadSection() {
   const subtitle = t('desktop.subtitle', { defaultValue: 'Faster, more stable, work offline' });
   const description = t('desktop.description', { defaultValue: 'Download the Windows desktop version for better performance, system integration, and offline usage. Same privacy-first approach — all processing stays on your machine.' });
   const downloadBtn = t('desktop.downloadBtn', { defaultValue: 'Download for Windows' });
-  const version = t('desktop.version', { defaultValue: 'v0.1.0' });
-  const size = t('desktop.size', { defaultValue: '28.6 MB' });
+  const version = t('desktop.version', { defaultValue: 'v0.1.1' });
+  const size = t('desktop.size', { defaultValue: '23.5 MB' });
   const platform = t('desktop.platform', { defaultValue: 'Windows x64' });
   const learnMore = t('desktopPage.learnMore', { defaultValue: 'Learn more' });
   const downloadCount = useDownloadCount();

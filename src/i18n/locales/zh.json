@@ -28,8 +28,8 @@
     "subtitle": "更快、更稳、离线可用",
     "description": "下载 Windows 桌面版，享受更流畅的性能、系统级集成和离线使用体验。同样的隐私优先 — 所有处理都在本地完成。",
     "downloadBtn": "下载 Windows 版",
-    "version": "v0.1.0",
-    "size": "28.6 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "downloadCount": "{{count}} 次下载",
     "features": [
@@ -54,8 +54,8 @@
     "description": "PixConvert 桌面版以原生速度转换图片，没有浏览器限制，支持 HEIC、TIFF 等更多格式，并内置批量重命名、智能抠图、证件照、文档扫描、OCR 等 18 项图片工具。所有处理都在你的电脑上完成。",
     "downloadBtn": "下载 Windows 版",
     "free": "免费",
-    "version": "版本 v0.1.0",
-    "size": "安装包 28.6 MB",
+    "version": "版本 v0.1.1",
+    "size": "安装包 23.5 MB",
     "platform": "Windows 10/11（64 位）",
     "whyTitle": "为什么选择桌面版",
     "why": [
@@ -214,7 +214,7 @@
       },
       {
         "q": "系统要求是什么？",
-        "a": "Windows 10 或 11，64 位。安装包约 29 MB，几秒钟即可装完。"
+        "a": "Windows 10 或 11，64 位。安装包约 23 MB，几秒钟即可装完。"
       },
       {
         "q": "如何更新到新版本？",

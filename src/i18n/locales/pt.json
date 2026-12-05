@@ -211,8 +211,8 @@
     "subtitle": "Mais rápido, mais estável, funciona offline",
     "description": "Baixe a versão desktop para Windows para melhor performance, integração com o sistema e uso offline. Mesma abordagem focada na privacidade — todo o processamento fica na sua máquina.",
     "downloadBtn": "Baixar para Windows",
-    "version": "v0.1.0",
-    "size": "5.5 MB",
+    "version": "v0.1.1",
+    "size": "23.5 MB",
     "platform": "Windows x64",
     "features": [
       {
